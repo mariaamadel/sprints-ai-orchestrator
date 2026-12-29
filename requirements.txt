@@ -1,0 +1,8 @@
+langgraph==1.2.25
+langchain==1.4.10
+langchain-core==1.7.7
+langchain-chroma==1.1.0
+chromadb==1.5.9
+pydantic==2.14.4
+pandas==2.3.3
+jupyter==1.1.1

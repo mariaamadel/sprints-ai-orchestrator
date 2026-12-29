@@ -1,0 +1,501 @@
+learner_id,name,bootcamp_track,completed_modules,python_assignment_score,target_salary_egp,preferred_employers,readiness_status
+SPR-1001,Ahmed Youssef,Advanced Agentic AI,12,95,30000,"Fawry, Swvl",Ready for Placement
+SPR-1002,Mona Ali,Backend,8,78,18000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1003,Karim Hassan,Frontend,15,88,15000,"Swvl",Ready for Placement
+SPR-1004,Fatima Ibrahim,Data Science,5,60,25000,"Fawry",Needs Review
+SPR-1005,Mahmoud Tareq,Advanced Agentic AI,10,92,35000,"e& Egypt, Fawry",In Progress
+SPR-1006,Salma Ezzat,Frontend,14,85,12000,"Vodafone Egypt, Swvl",Ready for Placement
+SPR-1007,Youssef Adel,Backend,2,40,15000,"Fawry",Needs Review
+SPR-1008,Nourhan Salem,Data Science,12,89,28000,"Swvl, e& Egypt",Ready for Placement
+SPR-1009,Omar Farouk,Advanced Agentic AI,7,75,22000,"Vodafone Egypt",In Progress
+SPR-1010,Habiba Mansour,Frontend,15,90,14000,"Swvl, Fawry",Ready for Placement
+SPR-1011,Tarek Said,Backend,11,81,17000,"Fawry, e& Egypt",In Progress
+SPR-1012,Laila Gamal,Data Science,3,50,20000,"Vodafone Egypt",Needs Review
+SPR-1013,Ali Mostafa,Advanced Agentic AI,12,98,40000,"Fawry, Swvl, e& Egypt",Ready for Placement
+SPR-1014,Dina Magdy,Backend,14,88,20000,"e& Egypt",Ready for Placement
+SPR-1015,Kareem Zaki,Frontend,5,65,10000,"Swvl",In Progress
+SPR-1016,Rana Shawky,Data Science,11,82,24000,"Fawry, Vodafone Egypt",In Progress
+SPR-1017,Hassan Othman,Advanced Agentic AI,4,55,25000,"e& Egypt",Needs Review
+SPR-1018,Sara Nabil,Frontend,15,95,16000,"Fawry, Swvl",Ready for Placement
+SPR-1019,Mostafa Amin,Backend,9,72,16000,"Vodafone Egypt",In Progress
+SPR-1020,Nadine Fawzy,Data Science,12,91,30000,"Swvl, e& Egypt",Ready for Placement
+SPR-1021,Eslam Wael,Advanced Agentic AI,1,0,20000,"Fawry",Dropped
+SPR-1022,Yasmin Fouad,Backend,13,87,19000,"Vodafone Egypt, Fawry",In Progress
+SPR-1023,Khaled Sobhy,Frontend,15,89,15000,"e& Egypt, Swvl",Ready for Placement
+SPR-1024,Mariam Radwan,Data Science,6,68,22000,"Fawry",In Progress
+SPR-1025,Amr Helmy,Advanced Agentic AI,12,100,45000,"Fawry, e& Egypt, Swvl",Ready for Placement
+SPR-1026,Hazem Fouad,Data Science,12,94,32000,e& Egypt,Ready for Placement
+SPR-1027,Esraa Sultan,Data Science,11,91,31000,"e& Egypt, Vodafone Egypt",Ready for Placement
+SPR-1028,Dina Farouk,Frontend,8,66,14000,e& Egypt,In Progress
+SPR-1029,Hesham Khalil,Backend,12,82,23000,"Swvl, Vodafone Egypt",In Progress
+SPR-1030,Mahmoud Selim,Frontend,1,45,13000,Swvl,Needs Review
+SPR-1031,Adham Hegazy,Frontend,12,80,15000,Vodafone Egypt,In Progress
+SPR-1032,Mahmoud Ghanem,Frontend,6,74,17000,Swvl,In Progress
+SPR-1033,Nadine Magdy,Backend,9,81,25000,"Fawry, e& Egypt",In Progress
+SPR-1034,Hossam Galal,Data Science,5,55,26000,e& Egypt,Needs Review
+SPR-1035,Khaled Fouad,Backend,14,100,25000,"e& Egypt, Fawry",Ready for Placement
+SPR-1036,Amir Naguib,Data Science,1,59,26000,e& Egypt,Needs Review
+SPR-1037,Mona Kamal,Data Science,7,69,32000,"Swvl, Vodafone Egypt, e& Egypt",In Progress
+SPR-1038,Salma Zaki,Backend,12,97,24000,Vodafone Egypt,In Progress
+SPR-1039,Amir Zaki,Advanced Agentic AI,5,72,32000,"e& Egypt, Swvl, Vodafone Egypt",In Progress
+SPR-1040,Mahmoud Morsy,Frontend,12,73,16000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1041,Heba Nabil,Advanced Agentic AI,12,92,35000,"e& Egypt, Vodafone Egypt",Ready for Placement
+SPR-1042,Karim Kamal,Data Science,11,80,30000,"Swvl, Fawry, Vodafone Egypt",In Progress
+SPR-1043,Amr Kamal,Frontend,15,96,17000,Vodafone Egypt,Ready for Placement
+SPR-1044,Khaled Shaheen,Frontend,15,99,18000,Swvl,Ready for Placement
+SPR-1045,Reem Helmy,Frontend,10,85,18000,Fawry,In Progress
+SPR-1046,Amir Rizk,Advanced Agentic AI,11,99,35000,"Swvl, Vodafone Egypt",Ready for Placement
+SPR-1047,Salma Helmy,Data Science,9,78,29000,"e& Egypt, Swvl",In Progress
+SPR-1048,Mostafa Rizk,Frontend,13,90,16000,"e& Egypt, Swvl, Vodafone Egypt",In Progress
+SPR-1049,Mostafa Attia,Frontend,2,56,14000,Fawry,Needs Review
+SPR-1050,Ali Adel,Advanced Agentic AI,11,89,37000,Vodafone Egypt,Ready for Placement
+SPR-1051,Nada Darwish,Advanced Agentic AI,9,76,32000,Swvl,In Progress
+SPR-1052,Youssef Mostafa,Backend,11,86,19000,"Vodafone Egypt, Fawry",In Progress
+SPR-1053,Laila Rizk,Advanced Agentic AI,12,85,34000,"Fawry, e& Egypt",Ready for Placement
+SPR-1054,Farida Selim,Advanced Agentic AI,0,30,29000,"e& Egypt, Fawry",Dropped
+SPR-1055,Salma Rizk,Data Science,10,82,31000,Swvl,In Progress
+SPR-1056,Mostafa Barakat,Frontend,12,87,18000,e& Egypt,In Progress
+SPR-1057,Wael Fawzy,Advanced Agentic AI,10,84,32000,"Vodafone Egypt, Swvl",In Progress
+SPR-1058,Menna Nabil,Frontend,13,86,16000,Fawry,In Progress
+SPR-1059,Nada Tawfik,Advanced Agentic AI,9,76,32000,"Fawry, e& Egypt",In Progress
+SPR-1060,Omar Fawzy,Frontend,13,89,15000,"Fawry, Swvl, e& Egypt",In Progress
+SPR-1061,Rana Attia,Frontend,13,94,16000,"Swvl, Fawry, Vodafone Egypt",In Progress
+SPR-1062,Bassel Khalil,Data Science,12,90,31000,Swvl,Ready for Placement
+SPR-1063,Shahd Selim,Data Science,10,86,31000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1064,Reem Nabil,Advanced Agentic AI,9,74,35000,Fawry,In Progress
+SPR-1065,Mona Fouad,Backend,13,77,23000,Swvl,In Progress
+SPR-1066,Shahd Emad,Advanced Agentic AI,7,89,35000,Vodafone Egypt,In Progress
+SPR-1067,Salma Morsy,Advanced Agentic AI,8,87,39000,e& Egypt,In Progress
+SPR-1068,Adham Abbas,Frontend,15,100,17000,Fawry,Ready for Placement
+SPR-1069,Shahd Badawy,Advanced Agentic AI,12,96,37000,"Fawry, Vodafone Egypt, e& Egypt",Ready for Placement
+SPR-1070,Heba Wael,Advanced Agentic AI,12,78,34000,"e& Egypt, Fawry",In Progress
+SPR-1071,Karim Sabry,Data Science,10,87,30000,"Fawry, Swvl, Vodafone Egypt",In Progress
+SPR-1072,Nadine Lotfy,Backend,5,53,19000,"Swvl, Fawry",Needs Review
+SPR-1073,Malak Younes,Backend,12,90,23000,Swvl,In Progress
+SPR-1074,Amir Gaber,Data Science,10,66,28000,"e& Egypt, Swvl",In Progress
+SPR-1075,Jana Shawky,Data Science,11,77,28000,"Fawry, Swvl",In Progress
+SPR-1076,Marwan Attia,Advanced Agentic AI,9,64,29000,"Fawry, Vodafone Egypt",In Progress
+SPR-1077,Jana Selim,Data Science,9,94,32000,Vodafone Egypt,In Progress
+SPR-1078,Seif Nabil,Backend,12,89,24000,"e& Egypt, Vodafone Egypt",In Progress
+SPR-1079,Hesham Saad,Data Science,10,72,30000,"Swvl, e& Egypt",In Progress
+SPR-1080,Mona Nassar,Frontend,14,91,16000,"e& Egypt, Vodafone Egypt",Ready for Placement
+SPR-1081,Hesham Hegazy,Backend,4,63,20000,Vodafone Egypt,Needs Review
+SPR-1082,Shahd Barakat,Advanced Agentic AI,11,86,33000,Fawry,Ready for Placement
+SPR-1083,Nada Magdy,Data Science,10,93,33000,Swvl,In Progress
+SPR-1084,Amir Ghanem,Frontend,2,19,12000,"Swvl, e& Egypt, Vodafone Egypt",Dropped
+SPR-1085,Shahd Magdy,Backend,5,60,23000,"Fawry, Vodafone Egypt",Needs Review
+SPR-1086,Sherif Kamal,Frontend,12,70,15000,"Vodafone Egypt, Fawry",In Progress
+SPR-1087,Hana Lotfy,Data Science,3,53,27000,Vodafone Egypt,Needs Review
+SPR-1088,Laila Naguib,Frontend,13,86,16000,Vodafone Egypt,In Progress
+SPR-1089,Fares Hassan,Frontend,15,99,17000,Vodafone Egypt,Ready for Placement
+SPR-1090,Sara Osman,Advanced Agentic AI,12,100,38000,e& Egypt,Ready for Placement
+SPR-1091,Nour Saad,Backend,11,72,22000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1092,Amir Rady,Backend,13,94,21000,e& Egypt,Ready for Placement
+SPR-1093,Bassel Anwar,Data Science,4,71,30000,"Fawry, e& Egypt, Vodafone Egypt",In Progress
+SPR-1094,Bassel Ashour,Advanced Agentic AI,1,11,26000,e& Egypt,Dropped
+SPR-1095,Mostafa Shaheen,Backend,11,83,21000,"Vodafone Egypt, Swvl",In Progress
+SPR-1096,Omar Hamdy,Advanced Agentic AI,0,48,28000,Vodafone Egypt,Needs Review
+SPR-1097,Aya Ashour,Frontend,12,96,19000,Fawry,In Progress
+SPR-1098,Tarek Sabry,Advanced Agentic AI,3,7,24000,Fawry,Dropped
+SPR-1099,Karim Morsy,Data Science,12,100,32000,"e& Egypt, Swvl",Ready for Placement
+SPR-1100,Fatima Khalil,Data Science,12,96,33000,"Swvl, e& Egypt",Ready for Placement
+SPR-1101,Sara Nassar,Advanced Agentic AI,9,83,33000,"Swvl, Vodafone Egypt",In Progress
+SPR-1102,Rowan Magdy,Data Science,12,95,36000,"Fawry, Swvl",Ready for Placement
+SPR-1103,Nour Mansour,Backend,4,68,21000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1104,Ziad Sabry,Data Science,9,85,32000,"Swvl, Fawry",In Progress
+SPR-1105,Dina Darwish,Backend,13,80,21000,"Vodafone Egypt, Fawry",In Progress
+SPR-1106,Karim Younes,Backend,11,86,22000,e& Egypt,In Progress
+SPR-1107,Wael Shaheen,Frontend,14,96,17000,Fawry,Ready for Placement
+SPR-1108,Rowan Ashour,Backend,11,77,24000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1109,Yasmin Shaheen,Frontend,14,95,16000,"Fawry, Vodafone Egypt",Ready for Placement
+SPR-1110,Omar Ashour,Backend,7,74,21000,Swvl,In Progress
+SPR-1111,Ahmed Tawfik,Advanced Agentic AI,0,42,29000,e& Egypt,Needs Review
+SPR-1112,Aya Farouk,Advanced Agentic AI,2,56,31000,"e& Egypt, Fawry, Swvl",Needs Review
+SPR-1113,Bassel Mansour,Backend,11,84,20000,Swvl,In Progress
+SPR-1114,Hossam Badawy,Frontend,12,79,16000,"Fawry, Vodafone Egypt, Swvl",In Progress
+SPR-1115,Islam Nabil,Frontend,2,52,14000,"Fawry, Vodafone Egypt",Needs Review
+SPR-1116,Laila Kamal,Frontend,10,82,16000,Fawry,In Progress
+SPR-1117,Habiba Adel,Advanced Agentic AI,9,79,36000,Fawry,In Progress
+SPR-1118,Malak Sherif,Backend,12,86,21000,"e& Egypt, Fawry",In Progress
+SPR-1119,Seif Ashour,Backend,12,98,23000,Vodafone Egypt,In Progress
+SPR-1120,Malak Wael,Backend,11,89,23000,e& Egypt,In Progress
+SPR-1121,Nadine Tawfik,Backend,14,89,25000,Vodafone Egypt,Ready for Placement
+SPR-1122,Menna Lotfy,Frontend,13,78,15000,Swvl,In Progress
+SPR-1123,Sherif Rady,Frontend,0,49,15000,"Swvl, Vodafone Egypt",Needs Review
+SPR-1124,Ramy Ashour,Backend,11,80,22000,Vodafone Egypt,In Progress
+SPR-1125,Rana Salem,Frontend,8,76,13000,Vodafone Egypt,In Progress
+SPR-1126,Rowan Fawzy,Advanced Agentic AI,11,100,37000,"Swvl, e& Egypt, Fawry",Ready for Placement
+SPR-1127,Heba Helmy,Advanced Agentic AI,0,35,26000,"e& Egypt, Swvl, Fawry",Needs Review
+SPR-1128,Rana Ashour,Advanced Agentic AI,10,80,34000,Swvl,In Progress
+SPR-1129,Fatima Sultan,Frontend,7,71,16000,"e& Egypt, Fawry",In Progress
+SPR-1130,Hazem Sultan,Advanced Agentic AI,9,77,35000,Swvl,In Progress
+SPR-1131,Shahd Sherif,Backend,14,89,25000,Swvl,Ready for Placement
+SPR-1132,Rana Barakat,Advanced Agentic AI,12,90,34000,"e& Egypt, Swvl",Ready for Placement
+SPR-1133,Ahmed Ramzy,Frontend,13,90,17000,"Swvl, e& Egypt, Fawry",In Progress
+SPR-1134,Jana Soliman,Data Science,10,87,32000,Vodafone Egypt,In Progress
+SPR-1135,Wael Anwar,Data Science,9,83,32000,Vodafone Egypt,In Progress
+SPR-1136,Rana Rady,Advanced Agentic AI,6,61,32000,Swvl,In Progress
+SPR-1137,Omar Darwish,Data Science,12,88,30000,"Swvl, e& Egypt",Ready for Placement
+SPR-1138,Menna Salem,Frontend,12,79,16000,"Vodafone Egypt, Swvl",In Progress
+SPR-1139,Fares Mostafa,Backend,14,85,26000,e& Egypt,Ready for Placement
+SPR-1140,Youssef Ramzy,Data Science,3,49,29000,"Fawry, e& Egypt",Needs Review
+SPR-1141,Nada Nabil,Frontend,0,49,13000,Fawry,Needs Review
+SPR-1142,Nada Galal,Data Science,3,30,25000,"Vodafone Egypt, e& Egypt",Dropped
+SPR-1143,Mariam Rashad,Data Science,0,32,23000,Swvl,Dropped
+SPR-1144,Menna Samy,Data Science,12,92,34000,Vodafone Egypt,Ready for Placement
+SPR-1145,Sherif Hassan,Data Science,10,75,28000,"Fawry, Vodafone Egypt",In Progress
+SPR-1146,Youssef Sherif,Data Science,0,47,27000,"Vodafone Egypt, Swvl",Needs Review
+SPR-1147,Nour Nabil,Advanced Agentic AI,10,91,34000,"Fawry, e& Egypt",In Progress
+SPR-1148,Reem Kamal,Backend,9,70,22000,"Swvl, Fawry, e& Egypt",In Progress
+SPR-1149,Mariam Attia,Data Science,10,98,33000,"Vodafone Egypt, Fawry",In Progress
+SPR-1150,Esraa Ashour,Backend,11,87,24000,Swvl,In Progress
+SPR-1151,Malak Abbas,Advanced Agentic AI,4,84,34000,"Fawry, e& Egypt, Swvl",In Progress
+SPR-1152,Hana Shawky,Advanced Agentic AI,8,55,31000,Fawry,In Progress
+SPR-1153,Amir Samy,Advanced Agentic AI,3,16,24000,Swvl,Dropped
+SPR-1154,Seif Hegazy,Backend,13,98,22000,"Swvl, Fawry",Ready for Placement
+SPR-1155,Marwan Shaheen,Advanced Agentic AI,9,82,37000,e& Egypt,In Progress
+SPR-1156,Hossam Salem,Frontend,12,91,15000,"Vodafone Egypt, Fawry, Swvl",In Progress
+SPR-1157,Youssef Barakat,Data Science,12,95,32000,"Fawry, Swvl, e& Egypt",Ready for Placement
+SPR-1158,Hana Rashad,Advanced Agentic AI,1,51,30000,Swvl,Needs Review
+SPR-1159,Malak Rizk,Backend,1,41,18000,"Vodafone Egypt, Fawry",Needs Review
+SPR-1160,Nadine Abbas,Data Science,9,90,30000,Swvl,In Progress
+SPR-1161,Fatima Ramzy,Frontend,15,93,20000,"Swvl, Vodafone Egypt, e& Egypt",Ready for Placement
+SPR-1162,Khaled Barakat,Data Science,0,37,28000,Vodafone Egypt,Needs Review
+SPR-1163,Seif Badawy,Advanced Agentic AI,9,79,34000,"Swvl, Fawry",In Progress
+SPR-1164,Rana Emad,Advanced Agentic AI,1,60,33000,"e& Egypt, Fawry",Needs Review
+SPR-1165,Islam Emad,Data Science,11,84,30000,"Swvl, Vodafone Egypt",In Progress
+SPR-1166,Sherif Sultan,Frontend,14,94,17000,Vodafone Egypt,Ready for Placement
+SPR-1167,Shahd Sultan,Advanced Agentic AI,12,100,37000,"Fawry, Swvl, Vodafone Egypt",Ready for Placement
+SPR-1168,Shahd Naguib,Frontend,14,94,19000,"e& Egypt, Fawry, Swvl",Ready for Placement
+SPR-1169,Malak Ezzat,Advanced Agentic AI,12,90,36000,"Fawry, e& Egypt, Vodafone Egypt",Ready for Placement
+SPR-1170,Sherif Sabry,Frontend,15,92,16000,"Vodafone Egypt, Swvl",Ready for Placement
+SPR-1171,Islam Fouad,Advanced Agentic AI,12,100,39000,Fawry,Ready for Placement
+SPR-1172,Farida Abbas,Backend,11,87,25000,"Fawry, Vodafone Egypt",In Progress
+SPR-1173,Hana Ashour,Data Science,11,75,28000,"Fawry, Vodafone Egypt",In Progress
+SPR-1174,Ali Galal,Advanced Agentic AI,9,74,34000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1175,Hana Attia,Advanced Agentic AI,1,39,27000,"Fawry, Vodafone Egypt",Needs Review
+SPR-1176,Wael Salem,Data Science,10,92,35000,"Swvl, e& Egypt, Vodafone Egypt",In Progress
+SPR-1177,Farida Samy,Backend,12,66,22000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1178,Bassel Galal,Advanced Agentic AI,5,86,33000,Fawry,In Progress
+SPR-1179,Bassel Magdy,Advanced Agentic AI,1,58,31000,"Fawry, Vodafone Egypt",Needs Review
+SPR-1180,Youssef Naguib,Data Science,10,85,31000,Fawry,In Progress
+SPR-1181,Menna Mansour,Data Science,9,82,30000,"e& Egypt, Swvl",In Progress
+SPR-1182,Rowan Lotfy,Frontend,14,97,18000,Fawry,Ready for Placement
+SPR-1183,Wael Nassar,Frontend,7,67,17000,"e& Egypt, Fawry, Vodafone Egypt",In Progress
+SPR-1184,Sara Gaber,Backend,12,95,22000,"e& Egypt, Swvl",In Progress
+SPR-1185,Karim Selim,Advanced Agentic AI,3,4,22000,"Swvl, e& Egypt",Dropped
+SPR-1186,Yasmin Osman,Advanced Agentic AI,10,82,34000,Vodafone Egypt,In Progress
+SPR-1187,Farida Ibrahim,Data Science,9,77,30000,Vodafone Egypt,In Progress
+SPR-1188,Tarek Fawzy,Data Science,11,96,32000,"Swvl, Fawry",Ready for Placement
+SPR-1189,Malak Soliman,Data Science,11,90,31000,"e& Egypt, Swvl",Ready for Placement
+SPR-1190,Sara Sabry,Data Science,0,34,24000,"Fawry, Swvl",Needs Review
+SPR-1191,Rowan Ibrahim,Advanced Agentic AI,12,86,34000,"Fawry, Vodafone Egypt",Ready for Placement
+SPR-1192,Shahd Anwar,Advanced Agentic AI,11,87,36000,e& Egypt,Ready for Placement
+SPR-1193,Islam Magdy,Data Science,10,88,31000,"e& Egypt, Vodafone Egypt",In Progress
+SPR-1194,Youssef Sultan,Frontend,15,96,18000,Swvl,Ready for Placement
+SPR-1195,Menna Abbas,Advanced Agentic AI,4,73,33000,e& Egypt,In Progress
+SPR-1196,Sherif Fouad,Data Science,5,19,22000,"Fawry, e& Egypt, Vodafone Egypt",Dropped
+SPR-1197,Bassel Ezzat,Data Science,10,87,32000,"Fawry, Swvl",In Progress
+SPR-1198,Mona Wael,Data Science,7,73,33000,Fawry,In Progress
+SPR-1199,Bassel Sherif,Frontend,6,70,17000,"e& Egypt, Fawry",In Progress
+SPR-1200,Mona Darwish,Data Science,12,91,32000,e& Egypt,Ready for Placement
+SPR-1201,Ahmed Nabil,Frontend,5,47,16000,"Fawry, e& Egypt",Dropped
+SPR-1202,Nour Sabry,Backend,1,44,19000,e& Egypt,Needs Review
+SPR-1203,Hana Barakat,Backend,9,68,23000,"Swvl, e& Egypt",In Progress
+SPR-1204,Esraa Samy,Advanced Agentic AI,11,87,36000,"e& Egypt, Fawry",Ready for Placement
+SPR-1205,Hana Morsy,Backend,9,78,23000,"Swvl, Vodafone Egypt",In Progress
+SPR-1206,Seif Younes,Frontend,12,79,15000,"e& Egypt, Fawry, Vodafone Egypt",In Progress
+SPR-1207,Nadine Galal,Advanced Agentic AI,5,75,32000,Fawry,In Progress
+SPR-1208,Khaled Galal,Backend,10,73,21000,"Fawry, Vodafone Egypt",In Progress
+SPR-1209,Ahmed Saad,Frontend,15,85,20000,"Vodafone Egypt, Fawry",Ready for Placement
+SPR-1210,Marwan Tawfik,Advanced Agentic AI,12,87,36000,Vodafone Egypt,Ready for Placement
+SPR-1211,Mostafa Kamal,Frontend,12,83,19000,Vodafone Egypt,In Progress
+SPR-1212,Amir Shawky,Backend,13,99,23000,Swvl,Ready for Placement
+SPR-1213,Ziad Mostafa,Advanced Agentic AI,10,82,34000,Vodafone Egypt,In Progress
+SPR-1214,Nour Barakat,Frontend,0,46,16000,"e& Egypt, Fawry",Needs Review
+SPR-1215,Marwan Barakat,Data Science,10,88,31000,"Swvl, Vodafone Egypt",In Progress
+SPR-1216,Nada Fouad,Frontend,14,88,13000,"e& Egypt, Fawry, Vodafone Egypt",Ready for Placement
+SPR-1217,Heba Sabry,Backend,11,84,22000,"Fawry, Swvl",In Progress
+SPR-1218,Nour Shaheen,Frontend,14,100,19000,e& Egypt,Ready for Placement
+SPR-1219,Ramy Selim,Frontend,14,89,18000,Fawry,Ready for Placement
+SPR-1220,Youssef Lotfy,Advanced Agentic AI,11,98,37000,"e& Egypt, Fawry",Ready for Placement
+SPR-1221,Tarek Magdy,Frontend,8,75,16000,Vodafone Egypt,In Progress
+SPR-1222,Youssef Helmy,Frontend,14,79,14000,Fawry,In Progress
+SPR-1223,Tarek Kamal,Backend,10,67,23000,Fawry,In Progress
+SPR-1224,Rowan Nassar,Advanced Agentic AI,9,91,35000,"e& Egypt, Swvl",In Progress
+SPR-1225,Youssef Rizk,Backend,12,96,26000,"e& Egypt, Vodafone Egypt",In Progress
+SPR-1226,Mona Ashour,Advanced Agentic AI,11,87,34000,Vodafone Egypt,Ready for Placement
+SPR-1227,Sara Wael,Backend,14,95,22000,"Swvl, e& Egypt",Ready for Placement
+SPR-1228,Habiba Fawzy,Data Science,1,48,27000,"Vodafone Egypt, e& Egypt",Needs Review
+SPR-1229,Ziad Hegazy,Frontend,13,69,16000,"e& Egypt, Vodafone Egypt",In Progress
+SPR-1230,Ali Salem,Advanced Agentic AI,9,85,34000,"e& Egypt, Fawry",In Progress
+SPR-1231,Ziad Gaber,Backend,9,70,19000,Vodafone Egypt,In Progress
+SPR-1232,Hazem Rizk,Advanced Agentic AI,4,60,30000,"Fawry, Vodafone Egypt",Needs Review
+SPR-1233,Sara Rady,Backend,13,98,24000,Vodafone Egypt,Ready for Placement
+SPR-1234,Wael Ramzy,Data Science,7,72,30000,Swvl,In Progress
+SPR-1235,Adham Helmy,Data Science,9,85,33000,Vodafone Egypt,In Progress
+SPR-1236,Sherif Barakat,Advanced Agentic AI,0,45,28000,"Swvl, e& Egypt",Needs Review
+SPR-1237,Mostafa Ghanem,Advanced Agentic AI,2,56,32000,"Vodafone Egypt, e& Egypt",Needs Review
+SPR-1238,Heba Galal,Advanced Agentic AI,4,70,34000,e& Egypt,In Progress
+SPR-1239,Fatima Barakat,Data Science,8,79,31000,"Vodafone Egypt, e& Egypt, Swvl",In Progress
+SPR-1240,Fares Emad,Data Science,12,79,27000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1241,Habiba Nabil,Data Science,10,92,34000,Fawry,In Progress
+SPR-1242,Sara Anwar,Advanced Agentic AI,4,34,28000,e& Egypt,Dropped
+SPR-1243,Heba Fouad,Advanced Agentic AI,12,100,39000,"Swvl, Fawry, Vodafone Egypt",Ready for Placement
+SPR-1244,Khaled Mostafa,Advanced Agentic AI,2,20,26000,"Swvl, e& Egypt",Dropped
+SPR-1245,Ali Magdy,Data Science,6,72,30000,"Swvl, Vodafone Egypt",In Progress
+SPR-1246,Nada Mostafa,Advanced Agentic AI,11,83,35000,Swvl,In Progress
+SPR-1247,Adham Rashad,Backend,2,58,22000,"Swvl, Vodafone Egypt",Needs Review
+SPR-1248,Doaa Nassar,Backend,11,74,22000,e& Egypt,In Progress
+SPR-1249,Hana Hassan,Advanced Agentic AI,9,84,35000,Vodafone Egypt,In Progress
+SPR-1250,Mostafa Morsy,Data Science,10,97,32000,Vodafone Egypt,In Progress
+SPR-1251,Farida Sherif,Backend,9,76,21000,"Fawry, e& Egypt",In Progress
+SPR-1252,Fatima Fawzy,Advanced Agentic AI,4,50,31000,Fawry,Needs Review
+SPR-1253,Salma Osman,Frontend,14,94,18000,Vodafone Egypt,Ready for Placement
+SPR-1254,Adham Badawy,Data Science,6,69,26000,Vodafone Egypt,In Progress
+SPR-1255,Mona Ramzy,Frontend,14,85,18000,"Vodafone Egypt, Fawry",Ready for Placement
+SPR-1256,Tarek Adel,Data Science,9,86,32000,Vodafone Egypt,In Progress
+SPR-1257,Islam Nassar,Frontend,3,60,17000,"Vodafone Egypt, Swvl, Fawry",Needs Review
+SPR-1258,Salma Mostafa,Frontend,12,72,16000,"Swvl, Vodafone Egypt",In Progress
+SPR-1259,Heba Sherif,Advanced Agentic AI,9,90,35000,Fawry,In Progress
+SPR-1260,Menna Fouad,Frontend,6,62,14000,"Fawry, Vodafone Egypt, e& Egypt",In Progress
+SPR-1261,Khaled Ashour,Frontend,14,90,16000,"Vodafone Egypt, Swvl",Ready for Placement
+SPR-1262,Nadine Ibrahim,Advanced Agentic AI,10,85,35000,"Swvl, Vodafone Egypt, Fawry",In Progress
+SPR-1263,Ali Fouad,Advanced Agentic AI,4,58,33000,"Vodafone Egypt, Swvl",Needs Review
+SPR-1264,Heba Mansour,Backend,1,53,20000,"Vodafone Egypt, e& Egypt",Needs Review
+SPR-1265,Youssef Badawy,Advanced Agentic AI,3,59,29000,"Swvl, Fawry, e& Egypt",Needs Review
+SPR-1266,Ali Ibrahim,Backend,14,95,27000,"Vodafone Egypt, Swvl",Ready for Placement
+SPR-1267,Toka Zaki,Backend,11,87,23000,"Swvl, Fawry",In Progress
+SPR-1268,Bassel Shaheen,Advanced Agentic AI,2,53,28000,"e& Egypt, Fawry, Vodafone Egypt",Needs Review
+SPR-1269,Marwan Naguib,Frontend,13,79,18000,"Vodafone Egypt, Fawry",In Progress
+SPR-1270,Farida Ezzat,Advanced Agentic AI,9,84,36000,e& Egypt,In Progress
+SPR-1271,Shahd Fawzy,Backend,12,87,22000,e& Egypt,In Progress
+SPR-1272,Sherif Khalil,Advanced Agentic AI,10,83,34000,"Swvl, Vodafone Egypt",In Progress
+SPR-1273,Fatima Attia,Data Science,10,90,31000,e& Egypt,In Progress
+SPR-1274,Mahmoud Darwish,Frontend,12,83,17000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1275,Amr Ramzy,Frontend,6,72,13000,"Fawry, e& Egypt",In Progress
+SPR-1276,Rowan Hegazy,Advanced Agentic AI,5,75,33000,Fawry,In Progress
+SPR-1277,Sherif Emad,Frontend,13,82,14000,Vodafone Egypt,In Progress
+SPR-1278,Mona Khalil,Backend,1,43,18000,"Swvl, Fawry",Dropped
+SPR-1279,Amr Abbas,Advanced Agentic AI,7,71,33000,"Fawry, Swvl",In Progress
+SPR-1280,Karim Hegazy,Advanced Agentic AI,12,100,36000,"e& Egypt, Swvl, Vodafone Egypt",Ready for Placement
+SPR-1281,Amr Magdy,Frontend,14,98,17000,"e& Egypt, Vodafone Egypt",Ready for Placement
+SPR-1282,Mona Emad,Data Science,6,70,29000,e& Egypt,In Progress
+SPR-1283,Adham Saad,Data Science,10,85,32000,e& Egypt,In Progress
+SPR-1284,Amr Rizk,Advanced Agentic AI,0,43,29000,"Vodafone Egypt, e& Egypt, Fawry",Needs Review
+SPR-1285,Mostafa Sultan,Data Science,12,78,30000,Vodafone Egypt,In Progress
+SPR-1286,Mahmoud Naguib,Advanced Agentic AI,6,75,34000,"Vodafone Egypt, Swvl, e& Egypt",In Progress
+SPR-1287,Ahmed Nassar,Frontend,15,82,17000,"Swvl, Vodafone Egypt",In Progress
+SPR-1288,Laila Darwish,Data Science,9,77,28000,"Fawry, e& Egypt, Swvl",In Progress
+SPR-1289,Salma Soliman,Advanced Agentic AI,9,61,30000,Swvl,In Progress
+SPR-1290,Shahd Sabry,Advanced Agentic AI,9,79,32000,Swvl,In Progress
+SPR-1291,Tarek Attia,Advanced Agentic AI,8,100,36000,"e& Egypt, Fawry",In Progress
+SPR-1292,Marwan Lotfy,Advanced Agentic AI,8,74,35000,"Vodafone Egypt, e& Egypt, Swvl",In Progress
+SPR-1293,Heba Ezzat,Backend,0,55,19000,"e& Egypt, Fawry, Vodafone Egypt",Needs Review
+SPR-1294,Heba Adel,Data Science,3,9,21000,"e& Egypt, Swvl",Dropped
+SPR-1295,Fatima Magdy,Backend,11,91,20000,"Swvl, e& Egypt",In Progress
+SPR-1296,Laila Khalil,Data Science,1,56,28000,Fawry,Needs Review
+SPR-1297,Malak Hegazy,Frontend,15,95,17000,Vodafone Egypt,Ready for Placement
+SPR-1298,Mariam Galal,Data Science,11,95,31000,"e& Egypt, Fawry",Ready for Placement
+SPR-1299,Hazem Abbas,Data Science,10,93,31000,"e& Egypt, Swvl",In Progress
+SPR-1300,Hana Nassar,Data Science,5,28,24000,Vodafone Egypt,Dropped
+SPR-1301,Tarek Younes,Advanced Agentic AI,11,79,33000,"Vodafone Egypt, Fawry",In Progress
+SPR-1302,Karim Salem,Frontend,11,84,18000,Swvl,In Progress
+SPR-1303,Hazem Nabil,Advanced Agentic AI,9,74,30000,"e& Egypt, Fawry",In Progress
+SPR-1304,Bassel Lotfy,Frontend,15,94,18000,"e& Egypt, Swvl",Ready for Placement
+SPR-1305,Rowan Anwar,Backend,13,80,24000,"Swvl, Vodafone Egypt",In Progress
+SPR-1306,Mariam Fouad,Frontend,7,49,14000,e& Egypt,In Progress
+SPR-1307,Amir Hassan,Frontend,8,65,16000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1308,Ziad Sherif,Data Science,9,83,29000,"Fawry, Swvl",In Progress
+SPR-1309,Reem Salem,Data Science,6,67,29000,"Vodafone Egypt, Swvl, Fawry",In Progress
+SPR-1310,Seif Morsy,Frontend,13,86,19000,"Vodafone Egypt, Fawry",In Progress
+SPR-1311,Menna Shawky,Frontend,15,100,19000,"Vodafone Egypt, Swvl",Ready for Placement
+SPR-1312,Reem Rizk,Backend,1,47,16000,"e& Egypt, Vodafone Egypt",Needs Review
+SPR-1313,Laila Saad,Frontend,12,89,19000,Fawry,In Progress
+SPR-1314,Heba Khalil,Backend,2,63,20000,"Vodafone Egypt, e& Egypt",Needs Review
+SPR-1315,Mostafa Rady,Data Science,9,87,33000,"Fawry, Vodafone Egypt",In Progress
+SPR-1316,Ahmed Shaheen,Backend,8,66,20000,e& Egypt,In Progress
+SPR-1317,Bassel Osman,Frontend,14,99,19000,"Swvl, e& Egypt",Ready for Placement
+SPR-1318,Aya Sherif,Backend,9,76,20000,Vodafone Egypt,In Progress
+SPR-1319,Ramy Ghanem,Backend,3,58,19000,Swvl,Needs Review
+SPR-1320,Tarek Ghanem,Data Science,10,88,30000,"Fawry, Swvl",In Progress
+SPR-1321,Islam Tawfik,Frontend,1,40,14000,Fawry,Needs Review
+SPR-1322,Hana Younes,Advanced Agentic AI,12,89,37000,"Vodafone Egypt, Fawry, Swvl",Ready for Placement
+SPR-1323,Aya Ezzat,Frontend,15,83,17000,e& Egypt,In Progress
+SPR-1324,Esraa Helmy,Frontend,4,20,13000,"Vodafone Egypt, Fawry",Dropped
+SPR-1325,Doaa Fouad,Backend,1,42,18000,Swvl,Needs Review
+SPR-1326,Rowan Sultan,Data Science,10,98,34000,"Swvl, Fawry",In Progress
+SPR-1327,Rowan Galal,Frontend,5,25,13000,"e& Egypt, Vodafone Egypt",Dropped
+SPR-1328,Hazem Badawy,Advanced Agentic AI,1,25,26000,"Swvl, Vodafone Egypt",Dropped
+SPR-1329,Khaled Wael,Advanced Agentic AI,7,76,32000,"Fawry, e& Egypt, Swvl",In Progress
+SPR-1330,Laila Barakat,Data Science,10,75,33000,"Fawry, e& Egypt",In Progress
+SPR-1331,Sherif Samy,Advanced Agentic AI,4,63,33000,Swvl,Needs Review
+SPR-1332,Menna Hegazy,Backend,13,99,24000,Fawry,Ready for Placement
+SPR-1333,Malak Samy,Data Science,9,68,29000,"e& Egypt, Vodafone Egypt",In Progress
+SPR-1334,Toka Kamal,Backend,10,71,21000,Vodafone Egypt,In Progress
+SPR-1335,Seif Shawky,Frontend,13,91,15000,"Vodafone Egypt, Fawry",In Progress
+SPR-1336,Omar Morsy,Frontend,10,86,18000,Vodafone Egypt,In Progress
+SPR-1337,Hesham Shawky,Data Science,12,89,31000,"Fawry, Swvl",Ready for Placement
+SPR-1338,Mahmoud Abbas,Data Science,6,75,32000,"e& Egypt, Fawry",In Progress
+SPR-1339,Aya Gaber,Frontend,15,98,19000,Swvl,Ready for Placement
+SPR-1340,Youssef Salem,Frontend,13,81,16000,"Swvl, Fawry",In Progress
+SPR-1341,Salma Salem,Advanced Agentic AI,10,83,33000,Swvl,In Progress
+SPR-1342,Laila Ghanem,Backend,14,88,23000,Fawry,Ready for Placement
+SPR-1343,Omar Galal,Frontend,15,93,16000,"Fawry, Vodafone Egypt",Ready for Placement
+SPR-1344,Salma Attia,Advanced Agentic AI,9,76,34000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1345,Bassel Fouad,Data Science,9,85,30000,"Swvl, Fawry, Vodafone Egypt",In Progress
+SPR-1346,Nadine Mansour,Advanced Agentic AI,11,100,39000,Fawry,Ready for Placement
+SPR-1347,Marwan Gaber,Data Science,10,82,33000,"e& Egypt, Fawry, Vodafone Egypt",In Progress
+SPR-1348,Dina Ramzy,Frontend,14,96,16000,"Fawry, e& Egypt",Ready for Placement
+SPR-1349,Farida Galal,Backend,5,53,18000,"Swvl, e& Egypt",Needs Review
+SPR-1350,Toka Helmy,Frontend,13,96,18000,Swvl,In Progress
+SPR-1351,Khaled Ezzat,Frontend,10,75,18000,Fawry,In Progress
+SPR-1352,Hesham Naguib,Backend,12,100,24000,Vodafone Egypt,In Progress
+SPR-1353,Hana Ramzy,Data Science,12,100,33000,"Vodafone Egypt, e& Egypt",Ready for Placement
+SPR-1354,Rowan Farouk,Backend,13,89,24000,"Swvl, Vodafone Egypt",Ready for Placement
+SPR-1355,Ahmed Ezzat,Data Science,10,76,27000,"Fawry, Vodafone Egypt, Swvl",In Progress
+SPR-1356,Hesham Morsy,Advanced Agentic AI,8,96,35000,"e& Egypt, Vodafone Egypt, Fawry",In Progress
+SPR-1357,Ziad Morsy,Backend,14,82,25000,Vodafone Egypt,In Progress
+SPR-1358,Doaa Ibrahim,Frontend,14,97,18000,"Swvl, Vodafone Egypt, e& Egypt",Ready for Placement
+SPR-1359,Rowan Salem,Data Science,9,79,30000,"Vodafone Egypt, Swvl",In Progress
+SPR-1360,Habiba Emad,Backend,14,88,23000,Fawry,Ready for Placement
+SPR-1361,Nada Rizk,Data Science,1,53,27000,"Fawry, Swvl",Needs Review
+SPR-1362,Toka Saad,Backend,12,100,25000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1363,Mona Sherif,Advanced Agentic AI,11,89,34000,"Swvl, Fawry",Ready for Placement
+SPR-1364,Ziad Naguib,Backend,13,100,23000,"Swvl, e& Egypt",Ready for Placement
+SPR-1365,Wael Nabil,Frontend,12,63,13000,"e& Egypt, Fawry, Vodafone Egypt",In Progress
+SPR-1366,Salma Galal,Data Science,9,78,29000,"e& Egypt, Fawry",In Progress
+SPR-1367,Farida Ramzy,Data Science,8,77,30000,"Vodafone Egypt, Swvl, e& Egypt",In Progress
+SPR-1368,Wael Sherif,Frontend,12,86,16000,"Vodafone Egypt, e& Egypt, Swvl",In Progress
+SPR-1369,Marwan Nabil,Advanced Agentic AI,10,76,36000,"Swvl, Fawry, e& Egypt",In Progress
+SPR-1370,Ramy Abbas,Frontend,12,84,15000,e& Egypt,In Progress
+SPR-1371,Seif Soliman,Data Science,12,100,32000,"e& Egypt, Swvl",Ready for Placement
+SPR-1372,Reem Emad,Frontend,15,93,17000,Fawry,Ready for Placement
+SPR-1373,Habiba Helmy,Frontend,8,74,17000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1374,Nada Ghanem,Advanced Agentic AI,10,76,34000,"Swvl, e& Egypt",In Progress
+SPR-1375,Heba Tawfik,Backend,5,68,20000,Vodafone Egypt,In Progress
+SPR-1376,Nour Emad,Advanced Agentic AI,5,61,30000,Fawry,Needs Review
+SPR-1377,Ziad Fawzy,Data Science,9,86,32000,"e& Egypt, Vodafone Egypt",In Progress
+SPR-1378,Marwan Fouad,Advanced Agentic AI,0,50,28000,"Swvl, e& Egypt",Needs Review
+SPR-1379,Heba Mostafa,Advanced Agentic AI,10,85,34000,"e& Egypt, Fawry",In Progress
+SPR-1380,Ramy Hassan,Data Science,9,83,33000,e& Egypt,In Progress
+SPR-1381,Malak Anwar,Advanced Agentic AI,6,86,36000,Swvl,In Progress
+SPR-1382,Hana Khalil,Advanced Agentic AI,12,92,37000,"Fawry, Swvl",Ready for Placement
+SPR-1383,Heba Lotfy,Advanced Agentic AI,1,31,25000,"e& Egypt, Vodafone Egypt, Swvl",Dropped
+SPR-1384,Hana Badawy,Advanced Agentic AI,11,100,37000,Swvl,Ready for Placement
+SPR-1385,Tarek Khalil,Advanced Agentic AI,11,81,34000,Swvl,In Progress
+SPR-1386,Amir Darwish,Frontend,0,33,11000,Swvl,Dropped
+SPR-1387,Nour Morsy,Advanced Agentic AI,9,80,34000,Swvl,In Progress
+SPR-1388,Rana Wael,Frontend,12,93,15000,e& Egypt,In Progress
+SPR-1389,Mahmoud Ibrahim,Frontend,13,100,20000,"Vodafone Egypt, Swvl, Fawry",In Progress
+SPR-1390,Karim Soliman,Frontend,15,83,14000,e& Egypt,In Progress
+SPR-1391,Sara Adel,Backend,11,94,25000,"Vodafone Egypt, Fawry",In Progress
+SPR-1392,Hazem Ashour,Advanced Agentic AI,11,88,33000,"Swvl, Fawry, Vodafone Egypt",Ready for Placement
+SPR-1393,Rana Nassar,Data Science,5,60,26000,"Fawry, Vodafone Egypt",Needs Review
+SPR-1394,Hossam Rashad,Backend,8,60,21000,e& Egypt,In Progress
+SPR-1395,Omar Tawfik,Advanced Agentic AI,11,100,35000,"Vodafone Egypt, e& Egypt",Ready for Placement
+SPR-1396,Marwan Saad,Data Science,4,71,31000,e& Egypt,In Progress
+SPR-1397,Dina Attia,Backend,12,88,22000,"Swvl, e& Egypt",In Progress
+SPR-1398,Laila Ashour,Backend,13,91,24000,e& Egypt,Ready for Placement
+SPR-1399,Ramy Rizk,Frontend,6,83,17000,"Fawry, Vodafone Egypt, e& Egypt",In Progress
+SPR-1400,Hazem Hassan,Advanced Agentic AI,7,80,32000,Fawry,In Progress
+SPR-1401,Sara Zaki,Advanced Agentic AI,10,79,32000,e& Egypt,In Progress
+SPR-1402,Toka Lotfy,Advanced Agentic AI,10,78,34000,Swvl,In Progress
+SPR-1403,Wael Soliman,Backend,11,84,24000,Swvl,In Progress
+SPR-1404,Reem Sabry,Advanced Agentic AI,0,56,30000,e& Egypt,Needs Review
+SPR-1405,Farida Rizk,Frontend,10,78,15000,"Swvl, Vodafone Egypt",In Progress
+SPR-1406,Doaa Osman,Advanced Agentic AI,2,41,30000,Swvl,Dropped
+SPR-1407,Ziad Attia,Frontend,12,86,12000,"Vodafone Egypt, Fawry",In Progress
+SPR-1408,Bassel Tawfik,Data Science,10,92,29000,"Swvl, Fawry",In Progress
+SPR-1409,Nadine Mostafa,Backend,9,91,24000,"Fawry, e& Egypt",In Progress
+SPR-1410,Sara Sherif,Backend,7,63,22000,"Swvl, e& Egypt, Fawry",In Progress
+SPR-1411,Nour Zaki,Backend,14,93,25000,e& Egypt,Ready for Placement
+SPR-1412,Islam Ezzat,Frontend,14,88,17000,"Vodafone Egypt, e& Egypt",Ready for Placement
+SPR-1413,Jana Rizk,Advanced Agentic AI,12,95,36000,"Vodafone Egypt, Fawry, e& Egypt",Ready for Placement
+SPR-1414,Dina Zaki,Backend,14,92,24000,Vodafone Egypt,Ready for Placement
+SPR-1415,Fares Ezzat,Backend,12,99,24000,"Swvl, e& Egypt",In Progress
+SPR-1416,Adham Selim,Advanced Agentic AI,12,91,36000,Fawry,Ready for Placement
+SPR-1417,Doaa Samy,Backend,12,78,21000,e& Egypt,In Progress
+SPR-1418,Karim Hamdy,Data Science,3,62,27000,"Swvl, Fawry",Needs Review
+SPR-1419,Fatima Hegazy,Data Science,2,66,27000,e& Egypt,In Progress
+SPR-1420,Fatima Hassan,Advanced Agentic AI,6,64,31000,"Vodafone Egypt, e& Egypt, Swvl",In Progress
+SPR-1421,Hana Adel,Advanced Agentic AI,11,80,34000,"Fawry, Vodafone Egypt",In Progress
+SPR-1422,Doaa Lotfy,Backend,10,78,21000,"e& Egypt, Vodafone Egypt",In Progress
+SPR-1423,Wael Mostafa,Data Science,11,80,29000,"e& Egypt, Fawry",In Progress
+SPR-1424,Dina Saad,Backend,5,8,15000,"Fawry, e& Egypt, Vodafone Egypt",Dropped
+SPR-1425,Shahd Saad,Backend,13,87,23000,"Vodafone Egypt, Swvl",Ready for Placement
+SPR-1426,Karim Rashad,Backend,13,97,26000,Swvl,Ready for Placement
+SPR-1427,Hesham Attia,Advanced Agentic AI,8,60,32000,"Fawry, Vodafone Egypt",In Progress
+SPR-1428,Mostafa Farouk,Advanced Agentic AI,12,93,35000,"Fawry, Swvl",Ready for Placement
+SPR-1429,Wael Younes,Frontend,15,93,18000,"Swvl, e& Egypt",Ready for Placement
+SPR-1430,Islam Younes,Advanced Agentic AI,7,72,34000,"Swvl, e& Egypt",In Progress
+SPR-1431,Reem Younes,Advanced Agentic AI,8,67,29000,Swvl,In Progress
+SPR-1432,Ahmed Ashour,Frontend,4,72,20000,"e& Egypt, Swvl, Vodafone Egypt",In Progress
+SPR-1433,Wael Khalil,Backend,0,46,19000,"Swvl, e& Egypt, Fawry",Needs Review
+SPR-1434,Mahmoud Hamdy,Data Science,10,94,33000,Swvl,In Progress
+SPR-1435,Youssef Wael,Advanced Agentic AI,6,71,30000,Vodafone Egypt,In Progress
+SPR-1436,Fatima Saad,Frontend,15,93,14000,"Vodafone Egypt, Fawry",Ready for Placement
+SPR-1437,Sherif Mostafa,Data Science,12,93,33000,Vodafone Egypt,Ready for Placement
+SPR-1438,Malak Hassan,Advanced Agentic AI,4,73,34000,"Vodafone Egypt, e& Egypt, Swvl",In Progress
+SPR-1439,Reem Adel,Advanced Agentic AI,2,48,30000,e& Egypt,Needs Review
+SPR-1440,Laila Sultan,Data Science,4,20,23000,Swvl,Dropped
+SPR-1441,Islam Selim,Data Science,3,36,25000,Fawry,Dropped
+SPR-1442,Hesham Ezzat,Data Science,9,73,29000,e& Egypt,In Progress
+SPR-1443,Nadine Ghanem,Advanced Agentic AI,12,94,35000,"Swvl, e& Egypt",Ready for Placement
+SPR-1444,Nadine Anwar,Data Science,9,91,31000,"Vodafone Egypt, Fawry",In Progress
+SPR-1445,Ali Gaber,Data Science,10,93,32000,"Vodafone Egypt, Fawry",In Progress
+SPR-1446,Nadine Attia,Data Science,5,64,27000,"e& Egypt, Vodafone Egypt",Needs Review
+SPR-1447,Menna Hassan,Backend,11,89,22000,Vodafone Egypt,In Progress
+SPR-1448,Heba Ramzy,Frontend,15,100,19000,"Swvl, Vodafone Egypt",Ready for Placement
+SPR-1449,Hossam Nabil,Data Science,11,93,33000,"e& Egypt, Swvl, Vodafone Egypt",Ready for Placement
+SPR-1450,Toka Salem,Frontend,13,79,15000,"e& Egypt, Vodafone Egypt",In Progress
+SPR-1451,Mahmoud Lotfy,Advanced Agentic AI,11,89,35000,"e& Egypt, Swvl, Fawry",Ready for Placement
+SPR-1452,Dina Rizk,Data Science,7,62,27000,"e& Egypt, Fawry",In Progress
+SPR-1453,Jana Galal,Data Science,12,75,31000,"Fawry, e& Egypt, Swvl",In Progress
+SPR-1454,Habiba Abbas,Backend,13,100,23000,e& Egypt,Ready for Placement
+SPR-1455,Sara Samy,Frontend,3,55,12000,Vodafone Egypt,Needs Review
+SPR-1456,Habiba Morsy,Backend,14,92,25000,Swvl,Ready for Placement
+SPR-1457,Khaled Mansour,Frontend,7,80,15000,"Swvl, Fawry",In Progress
+SPR-1458,Farida Gaber,Data Science,11,90,30000,Fawry,Ready for Placement
+SPR-1459,Salma Emad,Backend,11,78,22000,"Swvl, e& Egypt",In Progress
+SPR-1460,Laila Tawfik,Backend,13,89,22000,"Vodafone Egypt, e& Egypt, Swvl",Ready for Placement
+SPR-1461,Hesham Fouad,Frontend,12,80,18000,"Swvl, e& Egypt",In Progress
+SPR-1462,Marwan Sabry,Backend,0,50,20000,"e& Egypt, Vodafone Egypt",Needs Review
+SPR-1463,Mariam Sabry,Data Science,11,92,32000,Vodafone Egypt,Ready for Placement
+SPR-1464,Jana Fawzy,Data Science,9,95,32000,Fawry,In Progress
+SPR-1465,Ziad Saad,Data Science,5,73,33000,"Swvl, Vodafone Egypt, Fawry",In Progress
+SPR-1466,Khaled Osman,Data Science,3,57,28000,"Fawry, e& Egypt, Swvl",Needs Review
+SPR-1467,Shahd Ghanem,Data Science,4,51,26000,e& Egypt,Needs Review
+SPR-1468,Nada Sabry,Frontend,15,92,15000,"Swvl, Vodafone Egypt, Fawry",Ready for Placement
+SPR-1469,Yasmin Magdy,Data Science,5,64,30000,"Vodafone Egypt, e& Egypt",Needs Review
+SPR-1470,Bassel Wael,Advanced Agentic AI,5,19,25000,Swvl,Dropped
+SPR-1471,Aya Mostafa,Backend,4,60,20000,"Swvl, Vodafone Egypt",Needs Review
+SPR-1472,Amr Sultan,Advanced Agentic AI,10,97,36000,e& Egypt,In Progress
+SPR-1473,Fatima Hamdy,Frontend,13,70,16000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1474,Sara Badawy,Advanced Agentic AI,3,67,32000,Vodafone Egypt,In Progress
+SPR-1475,Ramy Ramzy,Frontend,14,80,18000,Fawry,In Progress
+SPR-1476,Bassel Hamdy,Data Science,12,100,34000,"e& Egypt, Swvl",Ready for Placement
+SPR-1477,Seif Abbas,Data Science,0,32,26000,Vodafone Egypt,Dropped
+SPR-1478,Seif Mansour,Backend,7,84,25000,e& Egypt,In Progress
+SPR-1479,Omar Zaki,Data Science,12,92,31000,"Swvl, Fawry, Vodafone Egypt",Ready for Placement
+SPR-1480,Tarek Wael,Data Science,7,73,31000,e& Egypt,In Progress
+SPR-1481,Mariam Mostafa,Frontend,5,1,14000,"Swvl, e& Egypt",Dropped
+SPR-1482,Salma Sabry,Data Science,12,96,32000,"e& Egypt, Vodafone Egypt",Ready for Placement
+SPR-1483,Hossam Magdy,Backend,11,77,24000,"Vodafone Egypt, e& Egypt",In Progress
+SPR-1484,Nour Salem,Advanced Agentic AI,11,84,34000,"Swvl, e& Egypt",In Progress
+SPR-1485,Doaa Mansour,Backend,13,88,22000,Fawry,Ready for Placement
+SPR-1486,Fares Samy,Data Science,2,57,27000,"e& Egypt, Swvl",Needs Review
+SPR-1487,Shahd Gaber,Frontend,13,95,19000,"Fawry, Vodafone Egypt",In Progress
+SPR-1488,Khaled Hegazy,Advanced Agentic AI,8,73,33000,"Swvl, Vodafone Egypt",In Progress
+SPR-1489,Ali Hassan,Data Science,11,100,33000,Swvl,Ready for Placement
+SPR-1490,Heba Abbas,Advanced Agentic AI,12,86,35000,e& Egypt,Ready for Placement
+SPR-1491,Rana Selim,Data Science,12,100,33000,"Vodafone Egypt, Fawry, e& Egypt",Ready for Placement
+SPR-1492,Hana Rady,Advanced Agentic AI,9,88,37000,"Vodafone Egypt, Swvl, e& Egypt",In Progress
+SPR-1493,Amr Soliman,Data Science,11,97,32000,"Swvl, Fawry",Ready for Placement
+SPR-1494,Youssef Magdy,Advanced Agentic AI,12,100,36000,"e& Egypt, Vodafone Egypt, Swvl",Ready for Placement
+SPR-1495,Wael Hegazy,Backend,4,61,19000,"Swvl, Vodafone Egypt, e& Egypt",Needs Review
+SPR-1496,Farida Farouk,Frontend,14,88,17000,Swvl,Ready for Placement
+SPR-1497,Mariam Helmy,Advanced Agentic AI,10,92,36000,e& Egypt,In Progress
+SPR-1498,Sherif Morsy,Data Science,10,86,31000,"Swvl, Fawry, Vodafone Egypt",In Progress
+SPR-1499,Khaled Magdy,Advanced Agentic AI,3,63,32000,"Swvl, e& Egypt",Needs Review
+SPR-1500,Nada Badawy,Backend,3,66,19000,"Swvl, Fawry",In Progress
